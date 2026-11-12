@@ -1,5 +1,5 @@
 set -e
-build(){
-  podman image build $@
+build() {
+	podman image build $@
 }
 $@

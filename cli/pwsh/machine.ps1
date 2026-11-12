@@ -1,8 +1,8 @@
 $ErrorActionPreference = "Stop"
-function delete{
+function delete {
     podman machine rm
 }
-function create{
+function create {
     podman machine init --user-mode-networking --now
 }
 if ($args.Count -gt 0) {

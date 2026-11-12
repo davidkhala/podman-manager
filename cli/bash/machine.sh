@@ -1,5 +1,5 @@
 set -e
-list(){
-  podman machine inspect
+list() {
+	podman machine inspect
 }
 $@
