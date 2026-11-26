@@ -1,3 +1,4 @@
+set -e
 ibm-cloud() {
 	echo $IBM_API_KEY | podman login -u iamapikey --password-stdin icr.io
 
